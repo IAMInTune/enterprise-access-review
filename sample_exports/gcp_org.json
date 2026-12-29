@@ -1,0 +1,4 @@
+[{"resource":"//cloudresourcemanager.googleapis.com/projects/sample","policy":{"bindings":[
+ {"role":"roles/owner","members":["user:ben@example.com","serviceAccount:deploy@sample.iam.gserviceaccount.com"]},
+ {"role":"roles/viewer","members":["user:ana@example.com","group:eng@example.com","deleted:user:old@example.com?uid=1"]}]}},
+ {"resource":"//storage.googleapis.com/sample-bucket","policy":{"bindings":[{"role":"roles/storage.objectViewer","members":["allUsers"]}]}}]
