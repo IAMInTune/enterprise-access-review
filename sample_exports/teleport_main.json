@@ -1,0 +1,3 @@
+[{"kind":"user","metadata":{"name":"ana@example.com"},"spec":{"roles":["access"],"traits":{"logins":["root"]},"status":{"is_locked":false}}},
+ {"kind":"user","metadata":{"name":"bot-ci","labels":{"teleport.internal/bot":"ci"}},"spec":{"roles":["bot-ci"]}},
+ {"kind":"user","metadata":{"name":"stranger@other.com"},"spec":{"roles":["editor"]}}]
