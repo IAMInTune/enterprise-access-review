@@ -1,0 +1,4 @@
+email,name,department,manager,status,aliases
+ana@example.com,Ana Sample,Engineering,lead@example.com,active,ana.s;aws-ana
+ben@example.com,Ben Sample,Finance,cfo@example.com,terminated,bsample
+cara@example.com,Cara Sample,Security,ciso@example.com,active,csample
