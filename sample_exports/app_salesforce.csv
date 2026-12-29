@@ -1,0 +1,3 @@
+app,account,email,role,last_login,enabled,mfa,account_type
+Salesforce,ben@example.com,ben@example.com,System Administrator,12/01/2026,yes,yes,user
+Salesforce,=HYPERLINK("x"),ana@example.com,Standard User,2026-12-01,yes,yes,user
