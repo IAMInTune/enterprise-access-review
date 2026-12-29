@@ -1,0 +1,6 @@
+{"UserDetailList":[
+ {"UserName":"aws-ana","Arn":"arn:aws:iam::111111111111:user/aws-ana","GroupList":["admins"],"AttachedManagedPolicies":[]},
+ {"UserName":"bsample","Arn":"arn:aws:iam::111111111111:user/bsample","GroupList":[],"AttachedManagedPolicies":[{"PolicyName":"ReadOnlyAccess","PolicyArn":"arn:aws:iam::aws:policy/ReadOnlyAccess"}]}],
+"GroupDetailList":[{"GroupName":"admins","AttachedManagedPolicies":[{"PolicyName":"AdministratorAccess","PolicyArn":"arn:aws:iam::aws:policy/AdministratorAccess"}],"GroupPolicyList":[]}],
+"RoleDetailList":[{"RoleName":"open-role","Path":"/","Arn":"arn:aws:iam::111111111111:role/open-role","AssumeRolePolicyDocument":{"Statement":[{"Effect":"Allow","Principal":{"AWS":"*"},"Action":"sts:AssumeRole"}]},"AttachedManagedPolicies":[{"PolicyName":"custom-all","PolicyArn":"arn:aws:iam::111111111111:policy/custom-all"}],"RolePolicyList":[]}],
+"Policies":[{"PolicyName":"custom-all","Arn":"arn:aws:iam::111111111111:policy/custom-all","PolicyVersionList":[{"IsDefaultVersion":true,"Document":{"Statement":{"Effect":"Allow","Action":"*","Resource":"*"}}}]}]}
