@@ -1,0 +1,3 @@
+[{"principalName":"cara@example.com","principalType":"User","principalId":"1","roleDefinitionName":"Owner","scope":"/subscriptions/sample"},
+ {"principalName":"partner_vendor.com#EXT#@example.onmicrosoft.com","principalType":"User","principalId":"2","roleDefinitionName":"Reader","scope":"/subscriptions/sample"},
+ {"principalName":"","principalType":"User","principalId":"3","roleDefinitionName":"Contributor","scope":"/subscriptions/sample"}]
