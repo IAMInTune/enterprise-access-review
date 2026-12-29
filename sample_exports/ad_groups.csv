@@ -1,0 +1,3 @@
+"SamAccountName","Mail","Enabled","LastLogonDate","Group"
+"csample","cara@example.com","True","2026-12-20","Domain Admins"
+"bsample","","True","2026-07-01","Backup Operators"
