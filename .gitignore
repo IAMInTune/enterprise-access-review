@@ -1,0 +1,5 @@
+exports/
+review_output/
+employees.csv
+__pycache__/
+.env
