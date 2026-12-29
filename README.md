@@ -7,6 +7,7 @@ Compares access exports from AWS, GCP, Azure, Snowflake, Teleport, Active Direct
 ## Start here
 - [INSTRUCTIONS.md](INSTRUCTIONS.md): how to try it and run a real review
 - [EXPORT_GUIDE.md](EXPORT_GUIDE.md): how to export access from each system
+- [SNOWFLAKE_QUERY_EXPLAINED.md](SNOWFLAKE_QUERY_EXPLAINED.md): how the Snowflake queries work, in plain language
 
 ## Files
 
@@ -15,6 +16,7 @@ Compares access exports from AWS, GCP, Azure, Snowflake, Teleport, Active Direct
 | `access_review.py` | Runs the review |
 | `export_okta.py` | Exports Okta users and admin roles |
 | `export_ad.ps1` | Exports Active Directory group members |
+| `snowflake_inherited_roles.sql` | Lists direct and inherited Snowflake roles |
 | `sample_employees.csv`, `sample_exports/` | Made-up data for practice |
 
 ## What it flags
@@ -32,7 +34,7 @@ Change `INACTIVE_DAYS` and the `PRIVILEGED` list at the top of the script to mat
 - **Groups are not opened up** in GCP or Azure. Review their members in Okta, Entra ID or Google Workspace.
 - **AWS IAM Identity Center** and **Microsoft Entra ID directory roles** are not in these exports. Add them as `app_` files.
 - **GCP** leaves out roles the person exporting isn't allowed to view.
-- **Snowflake** shows roles granted directly to users, not roles nested inside other roles. New grants can take about two hours to appear.
+- **Snowflake:** the query in the export guide shows only roles granted directly to users. Use `snowflake_inherited_roles.sql` to include roles inside other roles. New grants can take about two hours to appear.
 - **Active Directory** covers only the groups listed in `export_ad.ps1`. Its last sign-in date can lag by up to about two weeks.
 - **Teleport, GCP and Azure** exports don't include last sign-in, so it shows as `unknown`. Unknown does not mean active.
 - **Custom roles** are only marked privileged if their names match the list. Add yours.
