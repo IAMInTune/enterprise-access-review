@@ -1,4 +1,4 @@
-  # Enterprise access review
+# Enterprise access review
 
 Compares access exports from AWS, GCP, Azure, Snowflake, Teleport, Active Directory, Okta and other apps with an employee list. Produces a review sheet for managers and a summary for your records.
 
