@@ -1,4 +1,4 @@
-# Enterprise access review
+  # Enterprise access review
 
 Compares access exports from AWS, GCP, Azure, Snowflake, Teleport, Active Directory, Okta and other apps with an employee list. Produces a review sheet for managers and a summary for your records.
 
@@ -38,3 +38,8 @@ Change `INACTIVE_DAYS` and the `PRIVILEGED` list at the top of the script to mat
 - **Active Directory** covers only the groups listed in `export_ad.ps1`. Its last sign-in date can lag by up to about two weeks.
 - **Teleport, GCP and Azure** exports don't include last sign-in, so it shows as `unknown`. Unknown does not mean active.
 - **Custom roles** are only marked privileged if their names match the list. Add yours.
+## Before you use it
+
+Run this only on systems you're authorized to review. Check the results before you remove anyone's access.
+
+Product and company names belong to their owners. This project isn't affiliated with or endorsed by them.
